@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(timeout 5 node:*)",
+      "Bash(node:*)",
+      "WebFetch(domain:res.cloudinary.com)"
+    ]
+  }
+}
